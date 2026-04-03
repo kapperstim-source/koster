@@ -1,0 +1,1 @@
+Upload all files from this folder to the root of your GitHub repository. This version is self-contained: every HTML page already includes its own CSS and JavaScript, so it will still render correctly even if the assets folder is not loaded properly.
